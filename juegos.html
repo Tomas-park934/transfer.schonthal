@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Higher or Lower - Fútbol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="menu-principal">
+        <a href="descubre.html">DESCUBRE</a>
+        <a href="fichajes.html">FICHAJES</a>
+        <a href="valoresmercado.html">VALORES DE MERCADO</a>
+    </div>
+    <a href="index.html"><button>Inicio</button></a>
+</header>
+
+<h1>¿Quién tiene mayor valor de mercado?</h1>
+<h2>¿El jugador de la derecha vale más, menos o lo mismo?</h2>
+
+<div class="contenedor">
+
+    <div class="jugador">
+        <h2 id="nombre1">Mbappé</h2>
+
+        <div class="foto">
+            <img id="foto1" src="mbappe5.png" alt="Mbappé">
+        </div>
+
+        <p id="valor1"></p>
+    </div>
+
+    <div class="jugador">
+        <h2 id="nombre2">Haaland</h2>
+
+        <div class="foto">
+            <img id="foto2" src="haaland5.png" alt="Haaland">
+        </div>
+
+        <p id="valor2"></p>
+    </div>
+
+</div>
+
+<div class="flechas">
+    <button onclick="comprobar('menor')">&lt;</button>
+    <button onclick="comprobar('igual')">=</button>
+    <button onclick="comprobar('mayor')">&gt;</button>
+</div>
+
+<h2 id="resultado"></h2>
+
+<h3 id="puntos">Puntos: 0</h3>
+
+<button id="reiniciar" onclick="reiniciar()">Volver a jugar</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
